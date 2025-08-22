@@ -1,0 +1,38 @@
+*{
+    font-family: sans-serif,serif;
+}
+.bg{
+    width: 100%;
+    height: 100vh;
+    background-color: #896C6C;
+    justify-items: center;
+    align-content: center
+}
+.panal{
+    height: 20rem;
+    width: 30rem;
+    padding-top: 30px;
+    line-height: 40px;
+    border-radius: 20px;
+    text-align: center;
+    color: #896C6C;
+    background-color: #EEE5CA;
+}
+.panal p{
+    color: #000;
+    font-weight: 500;
+    font-size: 18px;
+}
+.panal button{
+    width: 10rem;
+    height: 4rem;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color: #E5BEB5;
+    font-weight: 700;
+}
+#result{
+    padding: 10px;
+    font-weight: 500;
+    color: #000;
+}
